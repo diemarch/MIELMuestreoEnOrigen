@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PedidosMiel">
+</Property><Property Name="Solution File" Value="C:\Proyectos\src\vb2010\PedidosMiel\PedidosMiel\PedidosMiel.sln">
+</Property><Property Name="Date" Value="Lunes, 07 de Marzo de 2016">
+</Property><Property Name="Time" Value="09:15:00 a.m.">
+</Property></Properties><Event ErrorLevel="0" Project="PedidosMiel" Source="Global.asax.vb.old" Description="backup file created">
+</Event><Event ErrorLevel="3" Project="PedidosMiel" Source="Global.asax.vb" Description="Converted">
+</Event><Event ErrorLevel="3" Project="PedidosMiel" Source="PedidosMiel.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PedidosMiel" Source="PedidosMiel.vbproj" Description="You have completed the first step in converting your Visual Studio .NET 2003 web project. To complete the conversion, please select your project in the Solution Explorer and choose the 'Convert to Web Application' context menu item.">
+</Event></UpgradeLog>

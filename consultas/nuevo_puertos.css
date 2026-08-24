@@ -1,0 +1,201 @@
+
+table        { font-family: Arial; font-size: 8pt }
+.leyenda     { font-family: Verdana; font-size: 10px; text-align:right }
+.comandos     { font-family: Verdana; font-size: 10px; text-align:left }
+.tableA8        { font-family: Arial; font-size: 8pt }
+.tableA10        { font-family:Arial; font-size: 10pt }
+.table10        { font-family: verdana; font-size: 10pt }
+
+.tdfondoamar { font-family: Verdana; font-size: 8pt; font-weight: bold; background-color: 
+               #E5E5E5 }
+.tdfondoamar1 { font-family: Verdana; font-size: 10pt; font-weight: bold; background-color: 
+               #FFF9DF }
+
+.tdborder    { border: 1px solid #808080;  }
+.tdborder10    { font-family: Verdana; font-size: 10pt;font-weight: bold; border: 1px solid #808080;  }
+.tdborder8    { font-family: Verdana; font-size: 8pt;font-weight: bold; border: 1px solid #808080;  }
+.tdlabel        { font-family: Verdana; font-size: 10pt; font-weight: bold; text-align: right; 
+               margin-right: 10 }
+a:active     { text-decoration: none }
+a:link       { text-decoration: none }
+a:visited    { text-decoration: none }
+
+
+.td_destacado1 {font-size: 8pt; font-family: Verdana; font-weight: bold; border-left-width:1px; border-right-width:1px; border-bottom-width:1px; background-color:#D3D3D3 }
+
+.txt_azulb     { font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; }
+
+.txt_rojob     { font-size: 8pt; font-family: Verdana; color: #FF3300; font-weight: bold; }
+
+.txt_azul_10b     { font-size: 10pt; font-family: Verdana; color: #234F72; font-weight: bold; }
+
+.tdoscuro   { font-size: 10px; font-family: Verdana; color: #FFFFFF; background-color: 
+               #234F72; text-align:center }   
+               
+.td_login   { font-size: 10pt; font-family: Verdana; color: #FFFFFF; background-color: 
+               #234F72; text-align:center; font-weight:bold }                
+
+.td_left   {  background-image:url('images/selecpuerto.gif') }                
+ 
+                        
+.busca1     { border-bottom:1px solid #9FA3A5; font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right: 
+               1px; padding-top: 0; padding-bottom: 0; background-image:url('images/fondo_busca1_02.gif') }
+
+
+.busca2     { border-left:1px solid #9FA3A5; border-bottom:1px solid #9FA3A5; font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right: 
+               1px; padding-top: 0; padding-bottom: 0; background-color: #DAEDF9 }
+               
+               
+.busca_b1     { font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right: 
+               1px; padding-top: 0; padding-bottom: 0; background-image:url('images/busca_b1_04.gif') }               
+  
+.busca_b2     { font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right: 
+               1px; padding-top: 0; padding-bottom: 0; background-image:url('images/busca_b2_05.gif') } 
+               
+.fecha_1     { font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right: 
+               1px; padding-top: 0; padding-bottom: 0; background-image:url('images/fecha_1_04.gif') }  
+               
+
+.fecha_2     { font-size: 8pt; font-family: Verdana; color: #234F72; font-weight: bold; 
+               padding-left: 1px; padding-right:1px; padding-top: 0; padding-bottom: 0; 
+               background-image:url('images/fecha_2_05.gif') }               
+               
+               
+.tdhead      { font-family: Verdana; font-size: 12pt; font-weight: bold; 
+               padding: 1px; color:#FFFFFF; text-align:left; background-image:url('images/head_01.gif') }
+              
+.td_fondo    { background-color: #6DAACA}      
+
+.fondo_fecha  { background-color: #F9FDFE}         
+
+
+.td_titulo   { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #234F72; 
+               padding: 0; ; color:#234F72; font-weight:bold; text-align:left }
+
+.td_titulo_azul { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #234F72; 
+               padding: 0; ; color:#234F72; font-weight:bold; text-align:right}
+               
+.td_titulo_rojo { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #234F72; 
+               padding: 0; ; color:#FF3300; font-weight:bold; text-align:right }
+             
+.td_tit_rojo   { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #234F72; 
+               	 padding: 0; color:#FF3300; font-weight:bold; text-align:right }
+                              
+.td_destacado {font-size: 8pt; font-family: Verdana; font-weight: bold; background-color: 
+               #F2F2F2}
+
+.td_linea {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family: Arial; }
+           
+.td_lineaN {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family: Arial; font-weight:bold }
+           
+           
+.td_linea10 {border-bottom:1px solid #E6E5E5; padding:0; font-size: 10pt; 
+           font-family: Arial; }
+ 
+ 
+.td_lineaV {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family:Verdana; }
+           
+.td_lineaV10 {border-bottom:1px solid #E6E5E5; padding:0; font-size: 10pt; 
+           font-family:Verdana; }           
+          
+.linea_resa {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family: Arial; background-color:#F2F2F2 }
+
+.linea_resaN {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family: Arial; background-color:#F2F2F2; font-weight:bold }           
+
+.linea_resaB {border-bottom:1px solid #E6E5E5; padding:0; font-size: 10pt; 
+           font-family: Arial; background-color:#F2F2F2 }  
+  
+  
+.linea_resaV {border-bottom:1px solid #E6E5E5; padding:0; font-size: 8pt; 
+           font-family: Verdana; background-color:#F2F2F2 }        
+           
+.encab_tabla   { border:1px solid #B3BABD; font-family: Verdana; font-size: 8pt; padding: 2px; ; color:#234F72; font-weight:bold; background-color:#DAEDF9 }
+
+.encab_tabla10   { border:1px solid #B3BABD; font-family: Verdana; font-size: 10pt; padding: 2px; ; color:#234F72; font-weight:bold; background-color:#DAEDF9 }
+
+
+.total   { font-family: Verdana; font-size: 8pt; padding: 2px; ; color:#000000; font-weight:bold; background-color:#DAEDF9 }
+
+.totales   { font-family: Arial; font-size: 10pt; padding: 2px; ; color:#000000; font-weight:bold; background-color:#DAEDF9 }
+
+.total_Border   {  padding: 2px; ; color:#000000; font-weight:bold; background-color:#DAEDF9; border:1px solid #B3BABD;}
+
+
+
+.border10_A    { font-family: Arial; font-size: 10pt;font-weight: bold; border: 1px solid #808080;  }
+
+.dividir   {  border-top: 1px solid #234F72; padding: 0;  }
+
+
+
+
+
+.tdbbordergris { border-bottom: 1px solid #E9E9E9 }
+.tdtborder   { font-family: Verdana; font-size: 10pt; border-top: 1px solid #000080; 
+
+               padding: 1 }
+ .tdtborder8   { font-family: Verdana; font-size: 8pt; border-top: 1px solid #000080; 
+
+               padding: 1 }
+
+.tdheadadmin     { border-bottom:1px solid #003399; font-family: Verdana; font-size: 10pt; 
+					font-weight: bold; padding: 1; text-transform:uppercase 
+                }
+               
+.tdfiltro      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+.tdfiltro1      { font-family: Verdana; font-size: 8pt;  
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+
+.tdimportes      { font-family: Verdana; font-size: 10pt;  
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+
+
+.tdborderadmin    { border: 1px solid #000080;   }
+
+input       { font-family: Verdana; font-size: 8pt }
+
+.tdheadadmin1      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+               border: 1px solid #000080; padding: 0;  }
+.tdheadadmin2      { border-bottom:1px solid #003399; font-family: Verdana; font-size: 10pt; 
+				 padding: 1; text-transform:uppercase 
+  }
+.tdfondo1      { font-family: Verdana; font-size: 8pt; background-color:#E6E6E6; font-weight:bold }
+.tdfondo2      { font-family: Verdana; font-size: 8pt; background-color:#F0F0F0; font-weight:bold }
+.tdfondo3      { font-family: Verdana; font-size: 8pt; background-color:#F8F8F8 ; font-weight:bold }
+.tdfondo      { font-family: Verdana; font-size: 8pt; background-color: #E8E8E8 }
+.tdfondogris      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+                background-color: #EBEBEB }
+                
+  .tdbordergris    { border: 1px solid #808080;  }
+                
+.tdtotales     { font-family: Verdana; font-size: 8pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+ .tdtotalesb     { font-family: Verdana; font-size: 8pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2; font-weight: bold; }
+  
+.tdtotales10     { font-family: Verdana; font-size: 10pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2; font-weight: bold; }             
+.tdcorte1   { font-family: Verdana; font-size: 8pt; border-bottom: 1px solid #C0C0C0; 
+               padding: 1; border-left-width:1; border-right-width:1; border-top-width:1; background-color:#E6E6E6; font-weight:bold }
+.tdcorte2   { font-family: Verdana; font-size: 8pt; border-bottom: 1px solid #C0C0C0; 
+               padding: 1; border-left-width:1; border-right-width:1; border-top-width:1; background-color:#F0F0F0 }
+.tdcorte3   { font-family: Verdana; font-size: 8pt; border-bottom: 1px solid #C0C0C0; 
+               padding: 1; border-left-width:1; border-right-width:1; border-top-width:1; background-color:#F8F8F8 }
+               
+
+ .tdbborder1   { font-family: Verdana; font-size: 8pt; border-bottom: 1px solid #C0C0C0; 
+               padding: 1 }

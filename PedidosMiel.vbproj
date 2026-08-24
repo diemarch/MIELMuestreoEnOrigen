@@ -1,0 +1,383 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProductVersion>8.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CDED81D3-AF58-4D07-B9A6-4438B384593F}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>PedidosMiel</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>PedidosMiel</RootNamespace>
+    <StartupObject />
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>Windows</MyType>
+    <UpgradeBackupLocation />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PedidosMiel.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PedidosMiel.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+    </COMReference>
+    <Reference Include="BSC.Data">
+      <Name>BSC.Data</Name>
+      <HintPath>bin\BSC.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine">
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+      <HintPath>PDFExportFiles\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource">
+      <Name>CrystalDecisions.ReportSource</Name>
+      <HintPath>PDFExportFiles\CrystalDecisions.ReportSource.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared">
+      <Name>CrystalDecisions.Shared</Name>
+      <HintPath>PDFExportFiles\CrystalDecisions.Shared.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.HtmlControls" />
+    <Import Include="System.Web.UI.WebControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Clases\CrystalHelper.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Clases\Helper.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.vb">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Modulos\ErrorHelper.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Modulos\Estructuras.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Modulos\General.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Paginas\ConfirmaPedidos.aspx.vb">
+      <DependentUpon>ConfirmaPedidos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ConfirmaPedidosBody.aspx.vb">
+      <DependentUpon>ConfirmaPedidosBody.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ConsultaPedidos.aspx.vb">
+      <DependentUpon>ConsultaPedidos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ConsultaPedidosBody.aspx.vb">
+      <DependentUpon>ConsultaPedidosBody.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\CuentasSeleccionar.aspx.vb">
+      <DependentUpon>CuentasSeleccionar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\CuentasSeleccionarBody.aspx.vb">
+      <DependentUpon>CuentasSeleccionarBody.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\DatosTambores.aspx.vb">
+      <DependentUpon>DatosTambores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ErrorMostrar.aspx.vb">
+      <DependentUpon>ErrorMostrar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\MainMenu.ascx.vb">
+      <DependentUpon>MainMenu.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\OnlyMenu.aspx.vb">
+      <DependentUpon>OnlyMenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PedidoABM.aspx.vb">
+      <DependentUpon>PedidoABM.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PedidoPrint.aspx.vb">
+      <DependentUpon>PedidoPrint.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PedidoPrint2.aspx.vb">
+      <DependentUpon>PedidoPrint2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\PedidoPrint3.aspx.vb">
+      <DependentUpon>PedidoPrint3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ProcedenciaSeleccionar.aspx.vb">
+      <DependentUpon>ProcedenciaSeleccionar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ProcedenciaSeleccionarBody.aspx.vb">
+      <DependentUpon>ProcedenciaSeleccionarBody.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\ProductorSeleccionar.aspx.vb">
+      <DependentUpon>ProductorSeleccionar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\VendedorInternoSeleccionar.aspx.vb">
+      <DependentUpon>VendedorInternoSeleccionar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Paginas\VendedorSeleccionar.aspx.vb">
+      <DependentUpon>VendedorSeleccionar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\EtiquetasChicas.vb">
+      <DependentUpon>EtiquetasChicas.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Reportes\EtiquetasFajas.vb">
+      <DependentUpon>EtiquetasFajas.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Reportes\EtiquetasGrandes1.vb">
+      <DependentUpon>EtiquetasGrandes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Content Include="Default.aspx" />
+    <Content Include="estilo1.css" />
+    <Content Include="Global.asax" />
+    <Content Include="imagenes\borrarlote.gif" />
+    <Content Include="imagenes\b_conpedidos.gif" />
+    <Content Include="imagenes\cargapedido.gif" />
+    <Content Include="imagenes\confirmado.gif" />
+    <Content Include="imagenes\confirmaped.gif" />
+    <Content Include="imagenes\consultapedido.gif" />
+    <Content Include="imagenes\Ftabla1.gif" />
+    <Content Include="imagenes\help.gif" />
+    <Content Include="imagenes\lupa.gif" />
+    <Content Include="imagenes\modif.gif" />
+    <Content Include="imagenes\noconfirmado.gif" />
+    <Content Include="imagenes\noconfirmado.png" />
+    <Content Include="imagenes\reimprimir.gif" />
+    <Content Include="imagenes\usuario.gif" />
+    <Content Include="imagenes\vendedor.gif" />
+    <Content Include="Paginas\ConfirmaPedidos.aspx" />
+    <Content Include="Paginas\ConfirmaPedidosBody.aspx" />
+    <Content Include="Paginas\ConsultaPedidos.aspx" />
+    <Content Include="Paginas\ConsultaPedidosBody.aspx" />
+    <Content Include="Paginas\CuentasSeleccionar.aspx" />
+    <Content Include="Paginas\CuentasSeleccionarBody.aspx" />
+    <Content Include="Paginas\DatosTambores.aspx" />
+    <Content Include="Paginas\ErrorMostrar.aspx" />
+    <Content Include="Paginas\MainMenu.ascx" />
+    <Content Include="Paginas\OnlyMenu.aspx" />
+    <Content Include="Paginas\PedidoABM.aspx" />
+    <Content Include="Paginas\PedidoPrint.aspx" />
+    <Content Include="Paginas\PedidoPrint2.aspx" />
+    <Content Include="Paginas\PedidoPrint3.aspx" />
+    <Content Include="Paginas\ProcedenciaSeleccionar.aspx" />
+    <Content Include="Paginas\ProcedenciaSeleccionarBody.aspx" />
+    <Content Include="Paginas\ProductorSeleccionar.aspx" />
+    <Content Include="Paginas\VendedorInternoSeleccionar.aspx" />
+    <Content Include="Paginas\VendedorSeleccionar.aspx" />
+    <Content Include="Reportes\Etiquetas.xsd" />
+    <Content Include="Scripts\ConfirmaPedidos.vbs" />
+    <Content Include="Scripts\ConsultaPedidos.vbs" />
+    <Content Include="Scripts\DatosTambores.vbs" />
+    <Content Include="Scripts\EfectosJava.js" />
+    <Content Include="Scripts\LoteBorrar.vbs" />
+    <Content Include="Scripts\PedidoABM.vbs" />
+    <Content Include="Scripts\PedidoPrint.vbs" />
+    <Content Include="Scripts\PedidoPrint3.vbs" />
+    <Content Include="Scripts\SeleccionaCuenta.vbs" />
+    <Content Include="Scripts\TamboresImprimir.vbs" />
+    <Content Include="Scripts\TamboresMostrar.vbs" />
+    <Content Include="Web.config" />
+    <EmbeddedResource Include="Default.aspx.resx">
+      <DependentUpon>Default.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Global.asax.resx">
+      <DependentUpon>Global.asax.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ConfirmaPedidos.aspx.resx">
+      <DependentUpon>ConfirmaPedidos.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ConfirmaPedidosBody.aspx.resx">
+      <DependentUpon>ConfirmaPedidosBody.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ConsultaPedidos.aspx.resx">
+      <DependentUpon>ConsultaPedidos.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ConsultaPedidosBody.aspx.resx">
+      <DependentUpon>ConsultaPedidosBody.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\CuentasSeleccionar.aspx.resx">
+      <DependentUpon>CuentasSeleccionar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\CuentasSeleccionarBody.aspx.resx">
+      <DependentUpon>CuentasSeleccionarBody.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\DatosTambores.aspx.resx">
+      <DependentUpon>DatosTambores.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ErrorMostrar.aspx.resx">
+      <DependentUpon>ErrorMostrar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\MainMenu.ascx.resx">
+      <DependentUpon>MainMenu.ascx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\OnlyMenu.aspx.resx">
+      <DependentUpon>OnlyMenu.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\PedidoABM.aspx.resx">
+      <DependentUpon>PedidoABM.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\PedidoPrint.aspx.resx">
+      <DependentUpon>PedidoPrint.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\PedidoPrint2.aspx.resx">
+      <DependentUpon>PedidoPrint2.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\PedidoPrint3.aspx.resx">
+      <DependentUpon>PedidoPrint3.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ProcedenciaSeleccionar.aspx.resx">
+      <DependentUpon>ProcedenciaSeleccionar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ProcedenciaSeleccionarBody.aspx.resx">
+      <DependentUpon>ProcedenciaSeleccionarBody.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\ProductorSeleccionar.aspx.resx">
+      <DependentUpon>ProductorSeleccionar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\VendedorInternoSeleccionar.aspx.resx">
+      <DependentUpon>VendedorInternoSeleccionar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paginas\VendedorSeleccionar.aspx.resx">
+      <DependentUpon>VendedorSeleccionar.aspx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\EtiquetasChicas.rpt">
+      <Generator>CrystalDecisions.VSShell.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EtiquetasChicas.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\EtiquetasFajas.rpt">
+      <Generator>CrystalDecisions.VSShell.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EtiquetasFajas.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\EtiquetasGrandes.rpt">
+      <Generator>CrystalDecisions.VSShell.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EtiquetasGrandes1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Folder Include="bin" />
+    <Folder Include="PDFExportFiles" />
+    <None Include="Reportes\Etiquetas.xsx">
+      <DependentUpon>Etiquetas.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{CF845C55-C321-4742-B673-E6212D061ED9}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent />
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+</Project>

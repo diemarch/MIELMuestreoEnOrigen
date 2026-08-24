@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "BSC.Data", "..\BSC\Data\BSC.Data.vbproj", "{3EF4EC13-F262-4179-9951-4123E1E8B2C0}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "PedidosMiel", "http://10.15.118.250/PedidosMiel/PedidosMiel/PedidosMiel.vbproj", "{CDED81D3-AF58-4D07-B9A6-4438B384593F}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "PedidosMielSetup", "PedidosMielSetup\PedidosMielSetup.vdproj", "{81EC49D2-B605-49A2-92A7-AE883D75D229}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		SoloProyecto|Any CPU = SoloProyecto|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.SoloProyecto|Any CPU.ActiveCfg = SoloProyecto|Any CPU
+		{3EF4EC13-F262-4179-9951-4123E1E8B2C0}.SoloProyecto|Any CPU.Build.0 = SoloProyecto|Any CPU
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.Debug|Any CPU.ActiveCfg = Debug
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.Debug|Any CPU.Build.0 = Debug
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.Release|Any CPU.ActiveCfg = Release
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.Release|Any CPU.Build.0 = Release
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.SoloProyecto|Any CPU.ActiveCfg = Release
+		{81EC49D2-B605-49A2-92A7-AE883D75D229}.SoloProyecto|Any CPU.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

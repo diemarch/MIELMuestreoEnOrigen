@@ -1,0 +1,124 @@
+
+A:link
+{
+    TEXT-DECORATION: none; color:#1A326F; font-family:Verdana; font-size:8pt
+}
+.tdfondo     { background-color: #E6F2FF; font-family:Verdana; font-size:8pt }
+.tdfondoc     { background-color: #F0F6FC; font-family:Verdana; font-size:8pt }
+.tdgrisclaro  { border:1px solid #A4A3A3; background-color: #F4F4F4; font-family:Verdana; font-size:8pt;font-weight:bold  }
+
+
+.tdfondogris  { border:1px solid #A4A3A3; background-color: #E9E9E6; font-family:Verdana; font-size:8pt;font-weight:bold  }
+.tdfondo1    { border:1px solid #1A326F; padding:0; background-color: #E6F2FF; font-family:Verdana; font-size:8pt; font-weight:bold }
+
+.tdamarillo  { border: 1px solid #FFD900; background-color: #FFF8CE; font-family:Verdana; font-size:10pt }
+A:visited
+{
+    FONT-WEIGHT: lighter;
+    COLOR: #0000cc;
+    TEXT-DECORATION: none; font-family:Verdana; font-size:8pt
+}
+A:hover
+{
+    COLOR: #1A326F;font-family:Verdana; font-size:8pt
+    
+}
+A:active
+{
+    TEXT-DECORATION: none; color:#000080; font-family:Verdana; font-size:8pt
+}
+BODY
+{
+    FONT-FAMILY: Verdana;
+    FONT-SIZE: 10pt;
+    BACKGROUND-COLOR: #ffffff;
+    TEXT-ALIGN: left
+}
+.BorderTable
+{
+    border:1px solid #035157; padding:0px; MARGIN: 0px;
+    BACKGROUND-COLOR: #FFFFFF
+}
+.DataTable
+{
+    padding:0px; FONT-SIZE: 8pt;
+    MARGIN: 0px;
+    WIDTH: 100%;
+    BACKGROUND-COLOR: #FFFFFF;
+    FONT-VARIANT: normal
+}
+.TableHeader
+{
+    BACKGROUND-COLOR: #1A326F;
+    FONT-WEIGHT: bold;
+    padding-right:0; padding-top:1; padding-bottom:1; font-family:Verdana;font-size:10pt; padding-left:1; color:#FFFFFF
+}
+input { font-family: Verdana; font-size: 8pt;  }
+
+.TDHeader
+{
+    padding:0; border:1px solid #1A326F; font-family:Verdana; font-size:10pt 
+}
+
+table        { font-family: Arial; font-size: 8pt }
+
+td           { font-family: Arial; font-size: 8pt }
+
+.tdBorder  { font-family: Verdana; font-size: 8pt; border: 1px solid #1A326F;  }
+.tdBorderb  { font-family: Verdana; font-size: 8pt; border: 1px solid #1A326F; font-weight:bold  }
+.tdBordergris  { font-family: Verdana; font-size: 8pt; border: 1px solid #A4A3A3;  }
+.TDtotales
+{
+   font-family:Verdana; font-size:8pt; background-color:#F2F2F2
+}
+
+.TDbborder
+{
+    border-bottom:1px solid #035157; padding:0; font-family:Arial; font-size:8pt; border-left-width:1; border-right-width:1; border-top-width:1 
+}
+.TDtborder
+{
+    border-top:1px solid #035157; padding:0; font-family:Arial; font-size:8pt; border-left-width:1; border-right-width:1; border-top-width:1px 
+}
+
+
+.tdtitulo    { padding:0; font-family: Verdana; font-size: 10pt; font-weight: bold; color:#1A326F; border-left-width:1px; border-right-width:1px; border-top-width:1px; border-bottom-style:solid; border-bottom-width:1px }
+
+.tdmenu
+{
+	font-weight: bold;
+	font-size: 8pt;
+	font-family: Verdana;
+	color:#464646;
+	background-color: #F2F2F2; 
+}
+.txtazul
+{
+	font-weight: bold;
+	font-size: 8pt;
+	font-family: Verdana;
+	color:#1A326F;
+}
+.txtgris
+{
+	font-weight: bold;
+	font-size: 8pt;
+	font-family: Verdana;
+	color:#464646;
+}
+
+.menuresaltado
+{
+	font-weight: bold;
+	font-size: 8pt;
+	font-family: Verdana;
+	background-color: #E3EBF3; color:#1A326F
+}
+.tdprincipal
+{
+	border:1px solid #D3DCE5; padding:0; font-weight: bold;
+	font-size: 8pt;
+	font-family: Verdana;
+	color:#1A326F;
+	background-color: #E6F2FF; 
+}

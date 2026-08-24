@@ -1,0 +1,7 @@
+http://10.15.0.50/pedidosmiel/pedidosmiel/default.aspx?xusuario=lf&xnombre=fumero&CuentaPedMiel=5122820|6609420|6593820&EligeVendMiel=N&EligeProdMiel=N
+
+http://10.15.0.50/pedidosmiel/pedidosmiel/default.aspx?xusuario=kf&xnombre=franchino&CuentaPedMiel=6525920&EligeVendMiel=N&EligeProdMiel=N
+
+http://10.15.0.50/pedidosmiel/pedidosmiel/default.aspx?xusuario=ce&xnombre=espina&CuentaPedMiel=&EligeVendMiel=S&EligeProdMiel=N
+
+http://10.15.0.50/pedidosmiel/pedidosmiel/default.aspx?xusuario=hb&xnombre=horacio&CuentaPedMiel=6617620|5122220&EligeVendMiel=N&EligeProdMiel=S

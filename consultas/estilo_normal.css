@@ -1,0 +1,95 @@
+
+table        { font-family: verdana; font-size: 8pt }
+.tableA10        { font-family:Arial; font-size: 10pt }
+.table10        { font-family: verdana; font-size: 10pt }
+
+.tdfondoamar { font-family: Verdana; font-size: 8pt; font-weight: bold; background-color: 
+               #E5E5E5 }
+.tdfondoamar1 { font-family: Verdana; font-size: 10pt; font-weight: bold; background-color: 
+               #FFF9DF }
+
+.tdborder    { border: 1px solid #808080;  }
+.tdborder10    { font-family: Verdana; font-size: 10pt;font-weight: bold; border: 1px solid #808080;  }
+.tdborder8    { font-family: Verdana; font-size: 8pt;font-weight: bold; border: 1px solid #808080;  }
+.tdlabel        { font-family: Verdana; font-size: 10pt; font-weight: bold; text-align: right; 
+               margin-right: 10 }
+a:active     { text-decoration: none }
+a:link       { text-decoration: none }
+a:visited    { text-decoration: none }
+
+.tdhead      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+               padding: 1; background-color: 
+               #67D7FC;  }
+               
+.tdhead1      { padding: 1; background-color: 
+               #67D7FC;  }
+               
+.tdbborder   { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #000080; 
+               padding: 1 }
+               
+.tdbborder10   { font-family: Verdana; font-size: 10pt; border-bottom: 1px solid #000080; 
+               padding: 1 }
+               
+.tdbbordergris { border-bottom: 1px solid #C0C0C0;  }
+
+.tdtborder   { font-family: Verdana; font-size: 10pt; border-top: 1px solid #000080; 
+               padding: 1 }
+               
+ .tdtborder8 { font-family: Verdana; font-size: 8pt; border-top: 1px solid #000080; 
+               padding: 1 }
+
+.tdheadadmin  { border-bottom:1px solid #003399; font-family: Verdana; font-size: 10pt; 
+					font-weight: bold; padding: 1; text-transform:uppercase 
+				}
+               
+.tdfiltro      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+ .tdfiltro1      { font-family: Verdana; font-size: 8pt;  
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+
+.tdimportes      { font-family: Verdana; font-size: 10pt;  
+               border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+
+
+.tdborderadmin    { border: 1px solid #000080;   }
+
+input       { font-family: Verdana; font-size: 8pt }
+
+.tdheadadmin1      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+               border: 1px solid #000080; padding: 0;  }
+.tdheadadmin2      { border-bottom:1px solid #003399; font-family: Verdana; font-size: 10pt; 
+				 padding: 1; text-transform:uppercase 
+  }
+.tdfondo1      { background-color: #E8E8E8 }
+.tdfondo      { font-family: Verdana; font-size: 8pt; background-color: #E8E8E8 }
+.tdfondogris      { font-family: Verdana; font-size: 10pt; font-weight: bold; 
+                background-color: #EBEBEB }
+                
+.tdbordergris    { border: 1px solid #808080;  }
+                
+.tdtotales     { font-family: Verdana; font-size: 8pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2 }
+.tdtotalesb     { font-family: Verdana; font-size: 8pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2; font-weight: bold; }
+  
+.tdtotales10     { font-family: Verdana; font-size: 10pt; border: 1px solid #808080; padding: 1; background-color: 
+               #F2F2F2; font-weight: bold; }
+
+.tdpizarra    { font-family: arial; font-size: 10px; border: 1px solid #F1A542; 
+ 				background-color:  #FFE2A8 }
+
+.tdpizarradatos    { font-family: arial; font-size: 10px; border: 1px solid #F1A542;  
+ 				 }
+.tdmonedas    { font-family: arial; font-size: 10px; border: 1px solid #006666; 
+ 				background-color:  #B8DCDC }
+
+.tdmonedasdatos    { font-family: arial; font-size: 10px; border: 1px solid #006666;  
+ 				 }
+ .tdfisico    { font-family: arial; font-size: 10px; border: 1px solid #7D98AE; 
+ 				background-color:  #D7E7E8 }
+
+.tdfisicodatos    { font-family: arial; font-size: 10px; border: 1px solid #7D98AE;  
+ 				 }

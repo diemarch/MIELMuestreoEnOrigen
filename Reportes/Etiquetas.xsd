@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<xs:schema id="Tambores" targetNamespace="http://tempuri.org/Etiquetas1.xsd" xmlns:mstns="http://tempuri.org/Etiquetas1.xsd" xmlns="http://tempuri.org/Etiquetas1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:element name="Tambores" msdata:IsDataSet="true" msdata:Locale="es-AR" msdata:EnforceConstraints="False">
+    <xs:complexType>
+      <xs:choice maxOccurs="unbounded">
+        <xs:element name="Tambor">
+          <xs:complexType>
+            <xs:attribute name="numero" form="unqualified" type="xs:string" />
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PedidosMiel.2010">
+</Property><Property Name="Solution File" Value="C:\Proyectos\src\vs2010\PedidosMiel\PedidosMiel.2010.sln">
+</Property><Property Name="Date" Value="Martes, 20 de Noviembre de 2012">
+</Property><Property Name="Time" Value="08:41 a.m.">
+</Property><Property Name="Log Number" Value="2">
+</Property></Properties><Event ErrorLevel="0" Project="BSC.Data" Source="..\BSC\Data\BSC.Data.vbproj" Description="The project file does not require conversion.">
+</Event><Event ErrorLevel="3" Project="BSC.Data" Source="..\BSC\Data\BSC.Data.vbproj" Description="No Conversion Required">
+</Event><Event ErrorLevel="2" Project="http://10.15.118.250/PedidosMiel/PedidosMiel/PedidosMiel.vbproj" Source="http://10.15.118.250/PedidosMiel/PedidosMiel/PedidosMiel.vbproj" Description="The project path 'C:\Inetpub\wwwroot\admisconsultas\PedidosMiel\PedidosMiel.vbproj' does not exist.">
+</Event><Event ErrorLevel="0" Project="" Source="PedidosMiel.2010.sln" Description="The solution file does not require conversion.">
+</Event><Event ErrorLevel="3" Project="" Source="PedidosMiel.2010.sln" Description="No Conversion Required">
+</Event></UpgradeLog>
